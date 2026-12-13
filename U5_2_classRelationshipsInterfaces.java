@@ -45,10 +45,14 @@ making the list of tasks to complete, giving them a:
         tasks.add(new Task(2, "Study the FRQ prompts for AP Government", 10));
         tasks.add(new Task(1, "Record video for the AP Physics extra Credit Project", 3));
         tasks.add(new Task(1, "Send Recorded video to Benji for the project", 2));
+        tasks.add(new Task(3, "Complete CompSci Code Testing Assignment", 9));
+        tasks.add(new Task(3, "Complete CompSci Method Design Assignment", 9));
         tasks.add(new Task(2, "Make a study guide for the AP Government MCQ exam on Tuesday", 8));
-        tasks.add(new Task(4, "work on the physics extra assignment, Fall Review 1", 5));
-        tasks.add(new Task(3, "Redo Some CSAwesome assignments if I'm a", 9));
+        tasks.add(new Task(3, "work on the physics extra assignment, Fall Review 1", 5));
+        tasks.add(new Task(4, "Redo Some CSAwesome assignments if I'm a", 9));
         tasks.add(new Task(5, "Make evidence guide for AP Lit (Hamlet) FRQ 3 for Friday", 9));
+        tasks.add(new Task(10, "Email Mr. Caro about the NHS project Idea", 3));
+        tasks.add(new Task(6, "Email Prof. Firouzian about final grade: thank him for teaching me this semester but clarify that his email from earlier was including my final grade", 9));
 
         //Using Comprable interface
         System.out.println("Tasks ordered by priority - #1 being most important, #10 least important");
